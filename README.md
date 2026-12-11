@@ -13,7 +13,7 @@ This microservice acts as a proxy service over the Dynamics 365 API provided to 
 
 This API uses the OData standard: https://docs.microsoft.com/en-us/odata/
 
-A test installation can be found here --> https://api.community.noi.testingmachine.eu/
+A test installation can be found here --> https://api.v2.community.noi.testingmachine.eu/
 
 ## Table of contents
 
@@ -54,7 +54,7 @@ The following environment variables are needed in ordert to get the lambda funct
 | TENANT_ID        | <TENANT_ID provided by Würth Phoenix>                        |
 | SERVICE_URL      | https://noitest.crm4.dynamics.com/api/data/v9.2              |
 | SERVICE_SCOPE    | https://noitest.crm4.dynamics.com/.default                   |
-| OPENID_AUTHORITY | https://auth.opendatahub.testingmachine.eu/auth/realms/noi/  |
+| OPENID_AUTHORITY | https://auth.opendatahub.testingmachine.eu/auth/realms/noi-community/  |
 
 ***Question**: The SERVICE_URL and SERVICE_SCOPE (...noitest...) will change in the future?*
 

@@ -30,11 +30,11 @@ Please refer to the official OData documentation which can be found [here](https
 
 The following URL queries for the accounts which are member of the NOI community:
 
-https://api.community.noi.testingmachine.eu/accounts?%24top=10&%24filter=Microsoft.Dynamics.CRM.ContainValues(PropertyName%3D%40p1,PropertyValues%3D%40p2)%20and%20statuscode%20eq%201&%40p1='crb14_accountcat_placepresscommunity'&%40p2=%5B'952210000'%5D&%24select=name,noi_nameit,websiteurl,emailaddress1,address1_line1,address1_city,address1_postalcode
+https://api.v2.community.noi.testingmachine.eu/accounts?%24top=10&%24filter=Microsoft.Dynamics.CRM.ContainValues(PropertyName%3D%40p1,PropertyValues%3D%40p2)%20and%20statuscode%20eq%201&%40p1='crb14_accountcat_placepresscommunity'&%40p2=%5B'952210000'%5D&%24select=name,noi_nameit,websiteurl,emailaddress1,address1_line1,address1_city,address1_postalcode
 
 This are the parts of the URL which form the query:
 
-1. `https://api.community.noi.testingmachine.eu`
+1. `https://api.v2.community.noi.testingmachine.eu`
    This is the base URL to the NOI community api.
 1. `/accounts`
    This is the endpoint which returns all accounts.
@@ -55,11 +55,11 @@ This are the parts of the URL which form the query:
 
 The following URL queries for the contacts which are member of the NOI community:
 
-https://api.community.noi.testingmachine.eu/contacts?%24filter=Microsoft.Dynamics.CRM.ContainValues(PropertyName%3D%40p1,PropertyValues%3D%40p2)%20and%20statuscode%20eq%201&%40p1='noi_contactcat_placepresscommunity'&%40p2=%5B'181640000'%5D&%24top=100&%24select=emailaddress1,firstname,lastname
+https://api.v2.community.noi.testingmachine.eu/contacts?%24filter=Microsoft.Dynamics.CRM.ContainValues(PropertyName%3D%40p1,PropertyValues%3D%40p2)%20and%20statuscode%20eq%201&%40p1='noi_contactcat_placepresscommunity'&%40p2=%5B'181640000'%5D&%24top=100&%24select=emailaddress1,firstname,lastname
 
 This are the parts of the URL which form the query:
 
-1. `https://api.community.noi.testingmachine.eu`
+1. `https://api.v2.community.noi.testingmachine.eu`
    This is the base URL to the NOI community api.
 1. `/contacts`
    This is the endpoint which returns all contacts.
